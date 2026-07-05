@@ -3,8 +3,8 @@
 
 **Student:** Heena Odedra  
 **Roll Number:** G25AIT1064  
-**Course:** Natural Language Understanding  
-**Date:** July 2026
+**Email:** g25ait1064@iitj.ac.in  
+**Course:** Natural Language Understanding
 
 ---
 
@@ -32,16 +32,17 @@ This project implements a Neural Machine Translation system for translating Sans
 ## Repository Contents
 
 ```
-├── FINAL_SUBMISSION.ipynb    # Main notebook with complete implementation
-├── submission.csv             # Test set predictions
-├── README.md                  # This file
-├── Assignment_NLU.pdf         # Assignment requirements
-├── train_sa_10000.csv        # Training data (Sanskrit)
-├── train_en_10000.csv        # Training data (English)
-├── dev_sa_1000.csv           # Development data (Sanskrit)
-├── dev_en_1000.csv           # Development data (English)
-├── test_sa_1000.csv          # Test data (Sanskrit)
-└── test_en_1000.csv          # Test data (English)
+├── g25ait1064-nlu-assignment-2-notebook.ipynb    # Main notebook with outputs
+├── g25ait1064-nlu-assignment-2-report.pdf        # Complete report (5 pages)
+├── submission.csv                                 # Test set predictions
+├── README.md                                      # This file
+├── Question-Assignment_NLU.pdf                             # Assignment requirements
+├── train_sa_10000.csv                            # Training data (Sanskrit)
+├── train_en_10000.csv                            # Training data (English)
+├── dev_sa_1000.csv                               # Development data (Sanskrit)
+├── dev_en_1000.csv                               # Development data (English)
+├── test_sa_1000.csv                              # Test data (Sanskrit)
+└── test_en_1000.csv                              # Test data (English)
 ```
 
 ---
@@ -75,7 +76,7 @@ pip install torch nltk bert-score pandas numpy matplotlib tqdm
 ### Pre-trained Model
 - **Name:** Helsinki-NLP/opus-mt-mul-en
 - **Type:** MarianMT (Transformer-based)
-- **Parameters:** ~143M
+- **Parameters:** 143,230,976
 - **Original Training:** Multilingual to English translation
 
 ### Fine-tuning Configuration
@@ -109,8 +110,8 @@ pip install torch nltk bert-score pandas numpy matplotlib tqdm
 
 | Metric | Score |
 |--------|-------|
-| **BLEU** | ~0.20 |
-| **BERTScore F1** | ~0.53 |
+| **BLEU** | 0.1997 |
+| **BERTScore F1** | 0.5356 |
 
 ---
 
@@ -133,6 +134,27 @@ pip install torch nltk bert-score pandas numpy matplotlib tqdm
 
 ---
 
+## Sample Translations
+
+**Example 1:**
+- **Sanskrit:** ते वीराः ।
+- **Reference:** Those are brave men.
+- **Predicted:** Those are viras.
+
+**Example 2:**
+- **Sanskrit:** एते तिथी ।
+- **Reference:** These two are dates.
+- **Predicted:** These are two.
+
+**Example 3:**
+- **Sanskrit:** 'इन्फ़ैनेट् लूप्' इतीदं व्यवस्थां निरुत्तरां कारयति ।
+- **Reference:** Infinite loop can cause the system to become unresponsive.
+- **Predicted:** The Infinite loop stops the system.
+
+*See `g25ait1064-nlu-assignment-2-notebook.ipynb` for more examples with full outputs.*
+
+---
+
 ## Challenges
 
 1. **Low-resource Language:** Limited parallel Sanskrit-English data available
@@ -140,22 +162,6 @@ pip install torch nltk bert-score pandas numpy matplotlib tqdm
 3. **Word Order Differences:** Sanskrit and English have different syntactic structures
 4. **Model Limitations:** Pre-trained model was not specifically trained on Sanskrit
 5. **Computational Constraints:** Large models require significant GPU resources
-
----
-
-## Sample Translations
-
-**Example 1:**
-- **Sanskrit:** ते वीराः ।
-- **Reference:** Those are brave men.
-- **Predicted:** [See notebook outputs]
-
-**Example 2:**
-- **Sanskrit:** एते तिथी ।
-- **Reference:** These two are dates.
-- **Predicted:** [See notebook outputs]
-
-*See `FINAL_SUBMISSION.ipynb` for more examples with full outputs.*
 
 ---
 
@@ -184,6 +190,44 @@ As per assignment requirements, this implementation uses a **pre-trained model**
 
 ---
 
+## Files Description
+
+### Main Files
+
+**g25ait1064-nlu-assignment-2-notebook.ipynb**
+- Complete implementation with all code
+- Includes training, evaluation, and prediction
+- Contains output results and sample translations
+- Ready to run on private test set
+
+**g25ait1064-nlu-assignment-2-report.pdf**
+- 5-page comprehensive report
+- All required sections (Introduction, Architecture, Training, Results, Examples, Experiments, Discussion, References)
+- Detailed error analysis
+- Pre-trained model disclosure
+
+**submission.csv**
+- 1000 test set predictions
+- Format: Source_id, Sentence_en
+- UTF-8 encoded
+- Ready for evaluation
+
+---
+
+## For Private Test Set Evaluation
+
+To run on the private test set during in-class evaluation:
+
+1. Load the private test CSV files
+2. Update file paths in the data loading cell
+3. Run the translation cells
+4. Generate new submission.csv with predictions
+5. Compute BLEU and BERTScore if references provided
+
+The notebook is structured to handle this with minimal changes.
+
+---
+
 ## References
 
 1. Helsinki-NLP OPUS-MT Models: https://github.com/Helsinki-NLP/OPUS-MT
@@ -197,16 +241,12 @@ As per assignment requirements, this implementation uses a **pre-trained model**
 ## Contact
 
 **Heena Odedra**  
-Roll: G25AIT1064  
-Email: [Your Email]  
-GitHub: https://github.com/g25ait1064-nlu-assignment-2
+**Roll:** G25AIT1064  
+**Email:** g25ait1064@iitj.ac.in  
+**GitHub:** https://github.com/g25ait1064-nlu-assignment-2
 
 ---
 
 ## License
 
-This project is submitted as part of academic coursework. The code and models used are subject to their respective licenses.
-
----
-
-**Last Updated:** July 5, 2026
+This project is submitted as part of academic coursework at IIT Jodhpur. The code and models used are subject to their respective licenses.
